@@ -1,0 +1,29 @@
+{
+  "title": "Ball encoding: code for a single-qubit HSL color encoding with order-optimal finite-shot recovery",
+  "upload_type": "software",
+  "description": "Code and results for the manuscript \"A single-qubit HSL color encoding with order-optimal finite-shot recovery\" (Scientific Reports, under review): encodings, decoders, checks of the bounds, shot sweeps, coherent-offset and Qiskit Aer noise experiments, and figure scripts.",
+  "creators": [
+    {
+      "name": "Yoon, Gang-Joon",
+      "affiliation": "National Institute for Mathematical Sciences"
+    },
+    {
+      "name": "Kim, SeonMin",
+      "affiliation": "Kookmin University",
+      "orcid": "0009-0001-3757-2761"
+    },
+    {
+      "name": "Yoon, Sang Min",
+      "affiliation": "Kookmin University"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "quantum image representation",
+    "Bloch ball",
+    "HSL color",
+    "finite-shot recovery",
+    "Qiskit"
+  ]
+}
