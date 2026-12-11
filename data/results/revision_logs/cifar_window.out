@@ -1,0 +1,5 @@
+k-d tree over 16777216 codewords built (12s)
+seed 0: 1000000 pixels, window farther than exact: 0, ties: 0, exact recovery window 84.552% vs exact 84.552%
+seed 1: 1000000 pixels, window farther than exact: 0, ties: 0, exact recovery window 84.577% vs exact 84.577%
+seed 2: 1000000 pixels, window farther than exact: 0, ties: 0, exact recovery window 84.490% vs exact 84.490%
+total 3000000 estimates: disagreements 0, ties 0, largest change in exact recovery 0.0000 points

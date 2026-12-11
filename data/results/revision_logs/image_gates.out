@@ -1,0 +1,3 @@
+HW=4: CNOT 13 (3HW+1=13), max Bloch deviation 4.44e-16
+HW=16: CNOT 49 (3HW+1=49), max Bloch deviation 9.44e-16
+HW=64: CNOT 193 (3HW+1=193), max Bloch deviation 2.22e-15

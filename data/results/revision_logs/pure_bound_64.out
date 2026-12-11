@@ -1,0 +1,12 @@
+M=262144  copies n=259521 (log2 17.9855)  pure-state cap (n+1)/M = 0.989998
+seed 0: exact 99.2809%  (1s)
+seed 1: exact 99.2966%  (1s)
+seed 2: exact 99.2561%  (1s)
+seed 3: exact 99.2657%  (1s)
+seed 4: exact 99.2851%  (1s)
+seed 5: exact 99.2783%  (1s)
+seed 6: exact 99.2992%  (1s)
+seed 7: exact 99.2710%  (1s)
+seed 8: exact 99.2599%  (1s)
+seed 9: exact 99.2809%  (1s)
+mean 99.2774%  s.e. 0.0046  min 99.2561%  vs pure-state cap 98.9998%

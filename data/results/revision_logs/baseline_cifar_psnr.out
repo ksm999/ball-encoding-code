@@ -1,0 +1,4 @@
+1000 images; error-free per seed: [426, 439, 437]; in all three seeds: 86; in at least one seed: 820
+(a) seeds averaged as MSE: 86 images with zero mean MSE; mean PSNR over the other 914: 84.0 dB
+(b) seeds averaged as PSNR: 820 images with infinite PSNR; mean PSNR over the other 180: 81.6 dB
+pooled exact recovery: 99.91% (seed 0)
