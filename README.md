@@ -10,6 +10,9 @@ saturation = radial fraction, hue = azimuth), prepared with one ancilla, read ou
 decoded to the nearest codeword. The scripts reproduce the tables and figures of the manuscript and the
 Supplementary Information, including the analyses added in the second revision.
 
+Version 2.0.1: adds `make_fig3_rev.py`, the script for Fig. 3 of the revised manuscript (reference, ball encoding at
+64^3, 128^3 and 256^3, channel-wise baseline at 256^3), and labels the hexagonal codebook "Hexagonal lattice" in Fig. 2.
+
 Version 2.0.0 (second revision). Changes from 1.0.0:
 - revised lower bounds (symmetric-subspace term for pure-state codes) and the direct check at L = 64;
 - window, certified and exact decoders and their comparison (Supplementary Table S11), including CIFAR-10 estimates;
@@ -58,7 +61,7 @@ the shot sweep look for `results_q/` in the working directory, or in the folder 
 | Table 3 caption (seed spread), density near the equator | `verify_EF.py` (E, F1) | |
 | Pure-state comparison at L = 64 (Results) | `check_pure_bound_64.py` | `python check_pure_bound_64.py 10` |
 | Fig. 2 | `make_fig2_rev.py` | `python make_fig2_rev.py` |
-| Fig. 3 | `regen_results.py` | `python regen_results.py fig3 --pickle <test_batch> --out ../results` |
+| Fig. 3 | `make_fig3_rev.py` | `python make_fig3_rev.py <test_batch> ../data/cifar10_indices/selected_indices.csv .` |
 | Table 4, Supplementary Tables S5 and S8 (ball rows), Supplementary Table S9 (CIFAR-10 row) | `run_cifar_tables.py` (re-implementation, see below) | `python run_cifar_tables.py <test_batch>` |
 | Table 4 footnote (baseline PSNR) | `check_baseline_cifar_psnr.py` | `python check_baseline_cifar_psnr.py <test_batch>` |
 | CIFAR-10 reweighting (Results) | `check_cifar_reweighting.py` | `python check_cifar_reweighting.py <test_batch> 256 20` |
