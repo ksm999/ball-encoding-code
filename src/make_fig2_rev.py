@@ -10,7 +10,7 @@ rows=[("Channel-wise angles",tj("base")),("Ball encoding",tj("II")),("Centered R
       ("MSR-QCI cube",tj("hu")),("Fibonacci (pure states)",tj("fib")),
       ("Cubic lattice",[[14.409,16.437,18.433],[16.871,18.896,20.876]]),
       ("FCC lattice",[[14.383,16.391,18.395],[16.719,18.717,20.720]]),
-      ("Hexagonal lattice ($C_6$)",[[14.47,16.47,18.48],[16.95,18.95,20.97]])]
+      ("Hexagonal lattice",[[14.47,16.47,18.48],[16.95,18.95,20.97]])]
 # bounds (delta=0.01)
 d=0.01; lg=np.log(1/(8*d*(1-2*d)))
 def cM(M):
